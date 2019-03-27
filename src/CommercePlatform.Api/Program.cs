@@ -69,3 +69,11 @@ public class AuthService
     public Task<object> ExecuteAsync(CancellationToken ct = default)
         => Task.FromResult<object>(new { Module = "auth" });
 }
+
+namespace Orders.Services;
+
+public class OrdersService
+{
+    public Task<object> ExecuteAsync(CancellationToken ct = default)
+        => Task.FromResult<object>(new { Module = "orders" });
+}
