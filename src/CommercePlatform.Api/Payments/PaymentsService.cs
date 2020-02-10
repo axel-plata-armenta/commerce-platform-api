@@ -181,3 +181,11 @@ public class PaymentsService
     public Task<object> ExecuteAsync(CancellationToken ct = default)
         => Task.FromResult<object>(new { Module = "payments" });
 }
+
+namespace Payments.Services;
+
+public class PaymentsService
+{
+    public Task<object> ExecuteAsync(CancellationToken ct = default)
+        => Task.FromResult<object>(new { Module = "payments" });
+}
