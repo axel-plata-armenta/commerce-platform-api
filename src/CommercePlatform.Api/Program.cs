@@ -1,0 +1,7 @@
+namespace Program.Services;
+
+public class ProgramService
+{
+    public Task<object> ExecuteAsync(CancellationToken ct = default)
+        => Task.FromResult<object>(new { Module = "program" });
+}
